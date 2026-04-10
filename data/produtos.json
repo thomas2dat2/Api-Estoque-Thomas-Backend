@@ -1,0 +1,34 @@
+[
+  {
+    "id": 2,
+    "nome": "Smartphone",
+    "descricao": "Celular Android",
+    "preco": 1800,
+    "quantidade": 20,
+    "categoria": "Tech"
+  },
+  {
+    "id": 3,
+    "nome": "Headset",
+    "descricao": "Fone gamer",
+    "preco": 250,
+    "quantidade": 30,
+    "categoria": "Acessórios"
+  },
+  {
+    "id": 4,
+    "nome": "Teclado Gamer",
+    "descricao": "Teclado mecânico RGB",
+    "preco": 400,
+    "quantidade": 10,
+    "categoria": "Periféricos"
+  },
+  {
+    "id": 5,
+    "nome": "Mouse",
+    "descricao": "",
+    "preco": 100,
+    "quantidade": 0,
+    "categoria": ""
+  }
+]
